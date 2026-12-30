@@ -1,0 +1,13 @@
+,value
+families,170080.0
+roots_all,196914.0
+share_with_later_member,0.31705667920978364
+cont_rate,22.450611476952023
+sale_rate,18.313146754468484
+assert_rate,0.8243179680150517
+mean_renew_count,0.2575552681091251
+mean_pend_yrs,4.579303180916433
+sd_ex_pend_yrs,0.6911262462267935
+corr_forecast_actual_log,0.8671210482794438
+sd_surprise_log,0.8041629496454109
+mean_surprise_log,-0.23595243583562794

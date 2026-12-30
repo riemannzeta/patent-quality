@@ -1,0 +1,16 @@
+[project]
+name = "software-patent-value"
+version = "0.1.0"
+description = "Phase 1-2: software-patent holder panel and the H1 patent-vs-holder decomposition"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.1",
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "pyfixest>=0.28",
+    "scipy>=1.13",
+    "matplotlib>=3.9",
+    "requests>=2.32",
+    "scikit-learn>=1.9.1",
+    "statsmodels>=0.15.0",
+]

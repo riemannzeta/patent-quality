@@ -1,0 +1,14 @@
+,value
+litigated_patents,3528.0
+cases,9403.0
+cases_with_entries,9391.0
+cases_with_statement,996.0
+cases_with_order,721.0
+cases_with_either,1345.0
+patents_in_case_with_order,857.0
+patents_in_case_with_either,1551.0
+statements_tagged,1820.0
+orders_tagged,979.0
+cost_low_orders_plus_one_statement,5925.0
+cost_high_all_docs_dockets_exhibits,42066.0
+cost_docket_sheets_all_cases,28209.0

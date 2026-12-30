@@ -1,0 +1,14 @@
+[project]
+name = "inventor-scouting-pilot"
+version = "0.1.0"
+description = "Phase 1 pilot: forward citations as a leading indicator, CPC G06F filings 2001-2010"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.1",
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "pyfixest>=0.28",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.9",
+    "requests>=2.32",
+]

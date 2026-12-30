@@ -1,0 +1,7 @@
+outcome,model,auc_test,n_test,positives_test
+lit,controls only,0.8357371385753731,73779,395
+lit,+ pre-suit citations by type,0.840181645500623,73779,395
+lit,+ applicant firms,0.8397377347112536,73779,395
+claim_constr,controls only,0.8156016589619184,73779,213
+claim_constr,+ pre-suit citations by type,0.8260321701480029,73779,213
+claim_constr,+ applicant firms,0.8255773711038946,73779,213

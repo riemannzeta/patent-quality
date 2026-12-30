@@ -1,0 +1,32 @@
+spec,model,term,pp_per_sd,se,lo,hi,n,label
+within holder x grant year,alone,log_first_words_z,2.8898908132506542,1.4155991589738968,0.11474576738500764,5.665035859116301,344694,Words in first independent claim (log; more = narrower)
+across holders,alone,log_first_words_z,2.7914322928757302,1.4813497788759542,-0.11208626367777086,5.694950849429231,384192,Words in first independent claim (log; more = narrower)
+within holder x grant year,alone,log_min_words_z,2.5359267775766905,1.3055787819276499,-0.023533974914921263,5.095387530068303,344694,Words in shortest independent claim (log)
+across holders,alone,log_min_words_z,2.9534281936139797,1.7191128913685867,-0.41611777863206134,6.322974165860021,384192,Words in shortest independent claim (log)
+within holder x grant year,alone,n_indep_z,-0.5665224671216946,0.2333183040695958,-1.0239204046267232,-0.10912452961666613,344694,Independent claims
+across holders,alone,n_indep_z,-1.5645799447844084,0.9376099076847207,-3.4023415623253586,0.2731816727565415,384192,Independent claims
+within holder x grant year,alone,narrowing_z,1.0219734300305126,0.5787266250640936,-0.11259328666115342,2.1565401467221785,295559,"Narrowing in examination (log words, grant minus publication)"
+across holders,alone,narrowing_z,1.3438478216534873,0.8607639416453821,-0.343301171119895,3.0309968144268695,330822,"Narrowing in examination (log words, grant minus publication)"
+within holder x grant year,alone,leniency_z,0.075446836742698,0.0515244552250676,-0.02557344140810229,0.1764671148934983,202354,Examiner leniency
+across holders,alone,leniency_z,0.16487517049052147,0.20202823524064756,-0.231119570987729,0.5608699119687719,227647,Examiner leniency
+within holder x grant year,alone,alice_p_z,0.13922744540905246,0.09400616196614593,-0.045078918739216295,0.32353380955732125,200276,Alice vulnerability (pre-Alice grants)
+across holders,alone,alice_p_z,-0.7455352171035403,0.4271768975517993,-1.5828398960495533,0.0917694618424727,224924,Alice vulnerability (pre-Alice grants)
+within holder x grant year,joint,log_first_words_z,3.308424879753535,1.8922667744364206,-0.4017651179263817,7.018614877433452,170351,Words in first independent claim (log; more = narrower)
+within holder x grant year,joint,n_indep_z,-0.51292342778152,0.24271208495245802,-0.9888119029542921,-0.03703495260874795,170351,Independent claims
+within holder x grant year,joint,narrowing_z,0.4245887457237257,0.2490056987013887,-0.06363969287069338,0.9128171843181447,170351,"Narrowing in examination (log words, grant minus publication)"
+within holder x grant year,joint,leniency_z,0.6455183856549223,0.29852804648650627,0.0601908900479462,1.2308458812618983,170351,Examiner leniency
+across holders,joint,log_first_words_z,2.6768750245358572,1.592025607280589,-0.443675524823234,5.797425573894948,192797,Words in first independent claim (log; more = narrower)
+across holders,joint,n_indep_z,-1.5163665569945064,1.0219265923768575,-3.5194584511591342,0.48672533717012123,192797,Independent claims
+across holders,joint,narrowing_z,0.972176561821448,0.6032263460302031,-0.21021541534519916,2.1545685389880953,192797,"Narrowing in examination (log words, grant minus publication)"
+across holders,joint,leniency_z,0.5885881343723819,0.11510068196234928,0.36297775807778043,0.8141985106669833,192797,Examiner leniency
+within holder x grant year,"joint, operating holders",log_first_words_z,3.360535902639378,1.9418152921525291,-0.44691376469377264,7.167985569972529,164420,Words in first independent claim (log; more = narrower)
+within holder x grant year,"joint, operating holders",n_indep_z,-0.5366153763996138,0.24579143273522228,-1.0185554005528228,-0.05467535224640474,164420,Independent claims
+within holder x grant year,"joint, operating holders",narrowing_z,0.4598549999767784,0.25197001856021,-0.03419979875824031,0.9539097987117972,164420,"Narrowing in examination (log words, grant minus publication)"
+within holder x grant year,"joint, operating holders",leniency_z,0.6642984372946857,0.30552230229400457,0.0652400237919909,1.2633568507973805,164420,Examiner leniency
+within holder x grant year,"joint, npe holders",log_first_words_z,1.5825849673635022,1.031861692983082,-0.45336490907428506,3.6185348438012896,4875,Words in first independent claim (log; more = narrower)
+within holder x grant year,"joint, npe holders",n_indep_z,0.3652922744671786,0.6688276488441478,-0.9543609099492184,1.6849454588835755,4875,Independent claims
+within holder x grant year,"joint, npe holders",narrowing_z,-0.11024766665645,0.3391706840276028,-0.77945994281044,0.5589646094975399,4875,"Narrowing in examination (log words, grant minus publication)"
+within holder x grant year,"joint, npe holders",leniency_z,-0.05458293400560376,0.3462600632786753,-0.7377831514780804,0.6286172834668728,4875,Examiner leniency
+within holder x grant year,"scope x Alice, due after Alice",log_first_words_z,2.7884614460092787,1.3049552382592475,0.2296963849152398,5.347226507103318,110980,Words in first independent claim (log; more = narrower)
+within holder x grant year,"scope x Alice, due after Alice",alice_p_z,0.3285167070980673,0.17536804793322233,-0.015346147908648577,0.6723795621047832,110980,Alice vulnerability (pre-Alice grants)
+within holder x grant year,"scope x Alice, due after Alice",scope_x_alice,-0.21946902065557886,0.10756534731222918,-0.43038388150101914,-0.008554159810138545,110980,scope_x_alice

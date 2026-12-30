@@ -1,0 +1,201 @@
+key,name,group,current,n,proposed,why,order
+veritas,Veritas Technologies Llc,b_npe,npe,6030,operating,Symantec storage spin-off (2016); bought its parent's patents,200
+paypal,"Paypal, Inc.",b_npe,npe,4324,operating,eBay spin-off; took eBay patents,201
+unwired,"Unwired Planet, Llc",b_npe,npe,2919,npe,"Unwired Planet, licensing company",202
+keysight,"Keysight Technologies, Inc.",b_npe,npe,2760,operating,Agilent spin-off,203
+rovi,"Rovi Guides, Inc.",b_npe,npe,2742,operating,TiVo/Rovi; licensing-heavy but sells products,204
+zhigu,Zhigu Holdings Limited,b_npe,npe,2740,npe,Holding company for patents bought from Microsoft,205
+gula,Gula Consulting Limited Liability Company,b_npe,npe,2581,npe,Intellectual Ventures shell,206
+optis,"Optis Wireless Technology, Llc",b_npe,npe,2500,npe,PanOptis assertion vehicle,207
+monument,"Monument Peak Ventures, Llc",b_npe,npe,2337,collision,"Monument Peak Ventures (Kodak patents, NPE) vs Monument Chemical",208
+entit,Entit Software Llc,b_npe,npe,2259,operating,Micro Focus / HPE software unit,209
+entropic,"Entropic Communications, Inc.",b_npe,npe,2146,npe,Later Entropic Communications LLC licensing vehicle; ambiguous,210
+oath,Oath Inc.,b_npe,npe,2065,operating,Verizon media unit (Yahoo/AOL),211
+xylon,Xylon Llc,b_npe,npe,1966,npe,Intellectual Ventures shell,212
+avaya,Avaya Inc,b_npe,npe,1808,operating,Communications equipment maker,213
+ipg,Ipg Electronics 503 Limited,b_npe,npe,1806,collision,"IPG Electronics 503 (Philips licensing, NPE) vs IPG Photonics",214
+mariana,Mariana Hdd B.V.,b_npe,npe,1776,operating,Hitachi GST / WD disk-drive entity,215
+north star,North Star Innovations Inc.,b_npe,npe,1573,npe,"North Star Innovations, NXP/Freescale patents",216
+thomson reuters,Thomson Reuters Global Resources,b_npe,npe,1488,operating,Information company,217
+polaris,Polaris Innovations Limited,b_npe,npe,1447,collision,"Polaris Innovations (Qimonda patents, NPE) vs Polaris Wireless",218
+chemtron,Chemtron Research Llc,b_npe,npe,1424,npe,Intellectual Ventures shell,219
+wilmington,"Wilmington Trust, National Association, As Administrative Agent",b_npe,npe,1292,lender,"Wilmington Trust as collateral agent; a lien, not a holder",220
+legerity,"Legerity, Inc.",b_npe,npe,1292,operating,Telecom chip maker,221
+beijing xiaomi,"Beijing Xiaomi Mobile Software Co., Ltd.",b_npe,npe,1240,operating,Phone maker,222
+servicenow,"Servicenow, Inc.",b_npe,npe,1228,operating,Software company; bought patents defensively,223
+nytell,Nytell Software Llc,b_npe,npe,1151,npe,Intellectual Ventures shell,224
+amdocs,Amdocs Development Limited,b_npe,npe,1085,operating,Software company,225
+inventor,"Inventor Holdings, Llc",b_npe,npe,1069,npe,"Inventor Holdings, Walker Digital vehicle",226
+xenogenic,Xenogenic Development Limited Liability Company,b_npe,npe,1059,npe,Intellectual Ventures shell,227
+haier,"Haier Us Appliance Solutions, Inc.",b_npe,npe,1034,operating,GE Appliances,228
+f poszat,"F. Poszat Hu, L.L.C.",b_npe,npe,996,npe,Intellectual Ventures shell,229
+rateze,Rateze Remote Mgmt. L.L.C.,b_npe,npe,974,npe,Intellectual Ventures shell,230
+snapchat,"Snapchat, Inc.",b_npe,npe,902,operating,Snap Inc.,231
+benhov,"Benhov Gmbh, Llc",b_npe,npe,898,npe,Intellectual Ventures shell,232
+uv,Uv Corp.,b_npe,npe,878,unsure,UV Corp; could not identify,233
+shoretel,"Shoretel, Inc.",b_npe,npe,874,operating,Phone-system maker,234
+s aqua,"S. Aqua Semiconductor, Llc",b_npe,npe,831,npe,Intellectual Ventures shell,235
+exelis,Exelis Inc.,b_npe,npe,817,operating,Defense contractor (ITT spin-off),236
+chartoleaux,Chartoleaux Kg Limited Liability Company,b_npe,npe,814,npe,Intellectual Ventures shell,237
+saturn,Saturn Licensing Llc,b_npe,npe,793,collision,Saturn Licensing (Sony patent holder) vs Saturn Corp (GM),238
+conduent,"Conduent Business Services, Llc",b_npe,npe,788,operating,Xerox services spin-off,239
+uber,"Uber Technologies, Inc.",b_npe,npe,787,operating,Ride-hailing company,240
+sovereign,"Sovereign Peak Ventures, Llc",b_npe,npe,778,collision,"Sovereign Peak Ventures (Panasonic patents, NPE) vs Sovereign Pharmaceuticals",241
+pantech,Pantech Inc.,b_npe,npe,756,operating,Phone maker; later patents sold for licensing,242
+macom,"Macom Connectivity Solutions, Llc",b_npe,npe,754,operating,Chip maker,243
+qorvo,"Qorvo Us, Inc.",b_npe,npe,747,operating,RF chip maker,244
+freescale,"Freescale Semiconductor, Inc.",b_npe,npe,747,operating,Chip maker,245
+mei,"Mei California, Inc.",b_npe,npe,744,operating,"MEI California, a Micron entity",246
+scansoft,"Scansoft, Inc.",b_npe,npe,736,operating,Nuance predecessor,247
+zarba,Zarbaña Digital Fund Llc,b_npe,npe,729,npe,Intellectual Ventures shell,248
+ademco,Ademco Inc.,b_npe,npe,681,operating,Resideo (Honeywell spin-off),249
+st wireless,St Wireless Sa,b_npe,npe,674,operating,ST-Ericsson,250
+waymo,Waymo Llc,b_npe,npe,662,operating,Alphabet self-driving unit,251
+cufer,Cufer Asset Ltd. L.L.C.,b_npe,npe,646,npe,Intellectual Ventures shell,252
+walmart,"Walmart Apollo, Llc",b_npe,npe,636,operating,Walmart IP holding,253
+carlow,Carlow Innovations Llc,b_npe,npe,616,npe,Intellectual Ventures shell,254
+x development,X Development Llc,b_npe,npe,609,operating,Alphabet X,255
+gearbox,"Gearbox, Llc",b_npe,npe,608,npe,Intellectual Ventures / Searete affiliate,256
+omnitracs,"Omnitracs, Inc.",b_npe,npe,608,operating,Fleet software,257
+joled,Joled Inc.,b_npe,npe,606,operating,OLED panel maker,258
+magnachip,"Magnachip Semiconductor, Ltd.",b_npe,npe,593,operating,Chip maker,259
+jjl,Jjl Technologies Llc,b_npe,npe,591,unsure,JJL Technologies; could not identify,260
+cdc,Cdc Propriete Intellectuelle,b_npe,npe,586,collision,CDC Propriété Intellectuelle (French patent fund) vs CDC Products,261
+corydoras,"Corydoras Technologies, Llc",b_npe,npe,586,npe,Assertion entity,262
+brooktree,"Brooktree Broadband Holding, Inc.",b_npe,npe,581,operating,Conexant unit,263
+forcepoint,Forcepoint Llc,b_npe,npe,576,operating,Security software,264
+credit,"Credit Suisse, As Administrative Agent",b_npe,npe,565,lender,"Credit Suisse as administrative agent; a lien, not a holder",265
+accenture,Accenture Global Services Limited,b_npe,npe,561,operating,Consulting firm,266
+global oled,Global Oled Technology Llc,b_npe,npe,554,npe,Kodak OLED patents held for licensing,267
+highbridge,"Highbridge Principal Strategies, Llc, As Collateral Agent",b_npe,npe,551,lender,"Highbridge Principal Strategies, a lender",268
+nds,Nds Limited,b_npe,npe,540,operating,Cisco video unit,269
+111616,111616 Opco (Delaware) Inc.,b_npe,npe,528,unsure,111616 Opco (Delaware); could not identify,270
+cingular,"Cingular Wireless Ii, Inc.",b_npe,npe,512,operating,AT&T Mobility,271
+advanced messaging,"Advanced Messaging Technologies, Inc.",b_npe,npe,505,operating,j2 Global subsidiary; ambiguous,272
+applied biosystems,"Applied Biosystems, Llc",b_npe,npe,492,operating,Life-science instruments,273
+enterasys,"Enterasys Networks, Inc.",b_npe,npe,492,operating,Network equipment,274
+ent,Ent. Services Development Corporation Lp,b_npe,npe,487,operating,HPE Enterprise Services / DXC,275
+mii,"Mii Newco, Inc.",b_npe,npe,454,unsure,MII Newco; could not identify,276
+bwi,Bwi Company Limited S.A.,b_npe,npe,446,operating,Auto-parts maker,277
+american vehicular,American Vehicular Sciences Llc,b_npe,npe,436,npe,Acacia subsidiary,278
+kip,Kip Cr P1 Lp,b_npe,npe,431,lender,"KIP CR P1, lender to Crossroads Systems",279
+aruba,"Aruba Networks, Inc.",b_npe,npe,427,operating,Network equipment (HPE),280
+tti,Tti Inventions A Llc,b_npe,npe,426,npe,"TTI Inventions, Telcordia patents",281
+faust,"Faust Communications, Llc",b_npe,npe,420,unsure,Faust Communications; could not identify,282
+constellation,Constellation Technologies Llc,b_npe,npe,418,collision,Constellation Technologies (Rockstar assertion arm) vs Constellation Pharmaceuticals,283
+aptiv,Aptiv Technologies Limited,b_npe,npe,417,operating,Auto-parts maker,284
+mederi,"Mederi Rf, Llc",b_npe,npe,402,operating,Medical device maker,285
+kps,Kps Special Situations Fund Ii L.P.,b_npe,npe,388,lender,"KPS Special Situations Fund, private equity lender",286
+chanyu,"Chanyu Holdings, Llc",b_npe,npe,379,unsure,Chanyu Holdings; could not identify,287
+carestream,"Carestream Health, Inc.",b_npe,npe,360,operating,Medical imaging,288
+infoprint,"Infoprint Solutions Company, Llc, A Delaware Corporation",b_npe,npe,356,operating,Printing (Ricoh/IBM),289
+freeslate,"Freeslate, Inc.",b_npe,npe,348,operating,Lab automation,290
+mediaone,"Mediaone Group, Inc. (Formerly Known As Meteor Acquisition, Inc.)",b_npe,npe,348,operating,Cable operator,291
+rembrandt,"Rembrandt Ip Management, Llc",b_npe,npe,347,npe,Rembrandt IP Management,292
+daedalus,Daedalus Blue Llc,b_npe,npe,347,collision,"Daedalus Blue (IBM patents, NPE) vs Daedalus Enterprises",293
+138,138 East Lcd Advancements Limited,b_npe,npe,342,npe,"138 East LCD Advancements, Seiko Epson patents",294
+drnc,"Drnc Holdings, Inc.",b_npe,npe,341,npe,InterDigital subsidiary,295
+advanced silicon,"Advanced Silicon Technologies, Llc",b_npe,npe,335,npe,"Advanced Silicon Technologies, assertion entity",296
+9051147,9051147 Canada Inc.,b_npe,npe,332,unsure,9051147 Canada Inc.; could not identify,297
+lantiq,Lantiq Beteiligungs-Gmbh & Co. Kg,b_npe,npe,331,operating,Chip maker (Intel),298
+teradata,"Teradata Us, Inc.",b_npe,npe,323,operating,Database company,299
+bsg,Bsg Tech Llc,b_op,operating,153,collision,BSG Tech LLC (NPE) vs BSG Bosch und Siemens,400
+location,"Location Labs, Inc.",b_op,operating,143,collision,Location Based Services-type plaintiffs vs Location Labs,401
+digi,Digi International Inc.,b_op,operating,131,operating,Digi International; check,402
+millennium,"Millennium Pharmaceuticals, Inc.",b_op,operating,118,operating,Millennium Pharmaceuticals,403
+adaptive,"Adaptive Spectrum And Signal Alignment, Inc.",b_op,operating,115,operating,"ASSIA; licensing-heavy, ambiguous",404
+celgene,Celgene Corporation,b_op,operating,108,operating,Pharma,405
+geotag,"Geotag, Inc.",b_op,operating,106,npe,Assertion entity,406
+sockeye,Sockeye Licensing Tx Llc,b_op,operating,105,npe,Sockeye Licensing TX,407
+global interactive,"Global Interactive Media, Inc.",b_op,operating,105,npe,Assertion entity,408
+rah,Rah Color Technologies Llc,b_op,operating,105,npe,"RAH Color Technologies, licensing",409
+lodsys,"Lodsys Group, Llc",b_op,operating,104,npe,Assertion entity,410
+consolidated,"Consolidated Nuclear Security, Llc",b_op,operating,103,unsure,"Several unrelated ""Consolidated"" firms",411
+visual,"Visual Creations, Inc.",b_op,operating,99,unsure,"Several unrelated ""Visual"" firms",412
+eon,"Eon Silicon Solution, Inc",b_op,operating,99,collision,EON Corp IP Holdings (NPE) vs EON Silicon Solution,413
+rambus,Rambus Inc.,b_op,operating,98,operating,Chip-interface firm; licensing-heavy,414
+long,"Long Range Systems, Llc",b_op,operating,96,unsure,"Several unrelated ""Long"" firms",415
+ncr,Ncr Atleos Corporation,b_op,operating,93,operating,NCR,416
+be,"Be Aerospace, Inc.",b_op,operating,91,collision,BE Aerospace vs BE Technology (NPE),417
+far,"Far North Patents, Llc",b_op,operating,91,collision,Far North Patents (NPE) vs Far Eastern New Century,418
+bandspeed,"Bandspeed, Llc",b_op,operating,90,npe,"Bandspeed LLC, licensing after product exit",419
+encoditech,"Llc, Encoditech",b_op,operating,89,npe,Assertion entity,420
+t rex,"T-Rex Hammer, Llc",b_op,operating,89,unsure,T-Rex; could not identify,421
+koninklijke,Koninklijke Philips Electronics N.V.,b_op,operating,87,operating,Philips,422
+pantaurus,Pantaurus Llc,b_op,operating,87,npe,Assertion entity,423
+shire,Shire Llc,b_op,operating,85,operating,Pharma,424
+mlr,"Mlr, Llc",b_op,operating,84,npe,"MLR LLC, licensing",425
+guyzar,Guyzar Llc,b_op,operating,84,npe,Assertion entity,426
+mcro,"Mcro, Inc.",b_op,operating,84,npe,"McRO (Planet Blue), licensing",427
+parthenon,Parthenon Unified Memory Architecture Llc,b_op,operating,83,npe,Parthenon Unified Memory Architecture,428
+interface,"Interface, Inc.",b_op,operating,83,unsure,"Several unrelated ""Interface"" firms",429
+rpost,Rpost Communications Limited,b_op,operating,82,operating,Small product firm that litigates; ambiguous,430
+otsuka,"Otsuka Pharmaceutical Co., Ltd.",b_op,operating,81,operating,Pharma,431
+sipco,"Sipco, Llc",b_op,operating,80,npe,Licensing entity,432
+p f,P & F Brother Industrial Corporation,b_op,operating,80,operating,P&F Brother Industrial,433
+protegrity,"Protegrity Us Holding, Llc",b_op,operating,79,operating,Data-security software,434
+cellular,Cellular Communications Equipment Llc,b_op,operating,79,npe,"Cellular Communications Equipment, Acacia",435
+cryptopeak,"Cryptopeak Solutions, Llc",b_op,operating,78,npe,Assertion entity,436
+personalized,"Personalized Media Communications, L.L.C.",b_op,operating,78,npe,Personalized Media Communications,437
+sapphire,Sapphire Therapeutics,b_op,operating,78,unsure,Sapphire; could not identify the plaintiff,438
+internet media,Internet Media Interactive Corporation,b_op,operating,78,npe,Assertion entity,439
+reflection,Reflection Marine Norge As,b_op,operating,78,unsure,Reflection; could not identify,440
+walker,"Walker Digital, Llc.",b_op,operating,77,npe,Walker Digital,441
+packet,Packet Intelligence Llc,b_op,operating,76,npe,Packet Intelligence,442
+ilife,"Ilife Solutions, Inc.",b_op,operating,76,npe,"iLife Technologies, assertion",443
+black,Black & Decker Inc.,b_op,operating,76,operating,Black & Decker,444
+papst,Papst Licensing Gmbh,b_op,operating,76,npe,Papst Licensing,445
+parkervision,"Parkervision, Inc",b_op,operating,75,operating,"Small product firm, now mostly litigation; ambiguous",446
+venadium,Venadium Llc,b_op,operating,74,npe,Assertion entity,447
+apple,Apple Inc.,b_op,operating,74,operating,Apple,448
+tq,"Tq Delta, Llc",b_op,operating,74,npe,TQ Delta,449
+estech,"Estech Systems Ip, Llc",b_op,operating,73,operating,ESI subsidiary of a product firm; ambiguous,450
+secure cam,"Secure Cam, Llc",b_op,operating,73,npe,Assertion entity,451
+longhorn,Longhorn Automotive Group Llc,b_op,operating,73,unsure,Longhorn; could not identify,452
+microsoft,"Microsoft Technology Licensing, Llc",b_op,operating,73,operating,Microsoft,453
+clouding,Clouding Corp.,b_op,operating,72,npe,Clouding IP,454
+global equity,"Global Equity Fintech, Inc.",b_op,operating,72,unsure,Global Equity; could not identify,455
+data scape,Data Scape Ltd.,b_op,operating,71,npe,Assertion entity,456
+implicit,"Implicit, Llc",b_op,operating,71,npe,Implicit LLC,457
+post,Post Media Systems Llc,b_op,operating,70,npe,"Post Media Systems, assertion",458
+kinglite,Kinglite Holdings Inc.,b_op,operating,70,npe,"Kinglite Holdings, licensing",459
+cypress,Cypress Semiconductor Corporation,b_op,operating,69,operating,Chip maker,460
+cxt,"Cxt Systems, Inc.",b_op,operating,69,npe,CXT Systems,461
+mirror,"Mirror Biologics, Inc.",b_op,operating,68,unsure,Mirror; could not identify,462
+anuwave,Anuwave Llc,b_op,operating,68,npe,Assertion entity,463
+unoweb,"Unoweb Virtual, Llc",b_op,operating,68,npe,Assertion entity,464
+motorola,"Motorola Mobility, Inc",b_op,operating,68,operating,Motorola,465
+lone,Lone Star Silicon Innovations Llc,b_op,operating,68,collision,Lone Star Silicon Innovations (NPE) vs Lone Star Medical,466
+symantec,Symantec Corporation,b_op,operating,67,operating,Symantec,467
+marking,"Marking Object Virtualization Intelligence, Llc",b_op,operating,66,npe,Marking Object Virtualization Intelligence,468
+blackbird,Blackbird Tech Llc,b_op,operating,65,npe,Blackbird Tech,469
+blue sky,"Blue Sky Networks, Llc",b_op,operating,64,unsure,Blue Sky; could not identify,470
+script,Script Security Solutions Llc,b_op,operating,64,npe,Script Security Solutions,471
+intermune,"Intermune, Inc.",b_op,operating,64,operating,Pharma,472
+macrosolve,"Macrosolve, Inc.",b_op,operating,64,npe,"Macrosolve, licensing",473
+st clair,"St. Clair Intellectual Property Consultants, Inc.",b_op,operating,64,npe,St. Clair IP Consultants,474
+rondevoo,"Rondevoo Technologies, Llc",b_op,operating,64,npe,Assertion entity,475
+iron,Iron Mountain Incorporated,b_op,operating,63,unsure,"Several unrelated ""Iron"" firms",476
+ntp,"Ntp, Incorporated",b_op,operating,63,npe,NTP,477
+nonend,Nonend Inventions N.V.,b_op,operating,62,npe,Nonend Inventions,478
+canatelo,Canatelo Llc,b_op,operating,62,npe,Assertion entity,479
+american patents,American Patents Llc,b_op,operating,62,npe,Assertion entity,480
+lighthouse,"Lighthouse Imaging Acquisition, Llc",b_op,operating,62,collision,"Several unrelated ""Lighthouse"" firms",481
+align,"Align Technology, Inc.",b_op,operating,62,operating,Align Technology,482
+trading,"Trading Technologies International, Inc.",b_op,operating,62,operating,Trading Technologies,483
+guada,Guada Technologies Llc,b_op,operating,61,npe,Guada Technologies,484
+clear,Clear Wireless Llc,b_op,operating,61,unsure,"Several unrelated ""Clear"" firms",485
+ddb,"Ddb Technologies, L.L.C.",b_op,operating,61,npe,DDB Technologies,486
+communication,Communication Advances Llc,b_op,operating,60,npe,Communication Advances LLC,487
+marshall,"Marshall Feature Recognition, Llc",b_op,operating,60,npe,Marshall Feature Recognition,488
+ocean,"Ocean Sub Ii, Llc (A Delaware Limited Liability Company)",b_op,operating,60,unsure,"Several unrelated ""Ocean"" firms",489
+wetro,Wetro Lan Llc,b_op,operating,60,npe,Wetro LAN,490
+logitraq,"Logitraq, Llc",b_op,operating,59,npe,Assertion entity,491
+aeritas,"Aeritas, Llc",b_op,operating,59,npe,Assertion entity,492
+dietgoal,Dietgoal Innovations Llc,b_op,operating,58,npe,DietGoal Innovations,493
+flashpoint,"Flashpoint Technology, Inc.",b_op,operating,57,npe,"FlashPoint Technology, licensing",494
+lexos,"Lexos Media, Inc.",b_op,operating,56,npe,Lexos Media,495
+affinity,"Affinity Labs Of Texas, Llc",b_op,operating,56,npe,Affinity Labs of Texas,496
+mantis,"Mantis Messaging, Inc.",b_op,operating,55,unsure,Mantis Messaging; could not identify,497
+ubicomm,"Ubicomm, Llc",b_op,operating,55,npe,Assertion entity,498
+proven,"Proven Networks, Llc",b_op,operating,54,npe,Proven Networks,499

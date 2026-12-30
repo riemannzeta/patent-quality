@@ -1,0 +1,13 @@
+outcome,spec,term,coef,se,lo,hi,n,buyer_kind
+suit (any plaintiff),around first sale,post,0.2538826530431374,0.07268034334495627,0.11142694999566219,0.39633835609061263,256206.0,all
+suit (any plaintiff),around first sale,post_c,-0.14415774988147884,0.06499434598911667,-0.27154866227778074,-0.01676683748517696,256206.0,all
+"{('constrained', 0.0): 0.33, ('constrained', 1.0): 0.44, ('other', 0.0): 0.511, ('other', 1.0): 0.791}",,means,,,,,,all
+suit (any plaintiff),around first sale,post,0.23144934066863954,0.10363946817111491,0.028299318729365613,0.43459936260791343,88527.0,acquisition
+suit (any plaintiff),around first sale,post_c,0.12453192567844483,0.10141682971207845,-0.0742613675002103,0.32332521885709997,88527.0,acquisition
+"{('constrained', 0.0): 0.188, ('constrained', 1.0): 0.38, ('other', 0.0): 0.316, ('other', 1.0): 0.393}",,means,,,,,,acquisition
+suit (any plaintiff),around first sale,post,-0.2025217740529467,0.10251769276353105,-0.40347089831222627,-0.0015726497936671413,96513.0,purchase
+suit (any plaintiff),around first sale,post_c,0.10813618937894312,0.09416110462518833,-0.07643284454735519,0.2927052233052414,96513.0,purchase
+"{('constrained', 0.0): 0.165, ('constrained', 1.0): 0.149, ('other', 0.0): 0.519, ('other', 1.0): 0.379}",,means,,,,,,purchase
+suit (any plaintiff),around first sale,post,0.7934452796646759,0.20376823481906922,0.3940158917060233,1.1928746676233286,66865.0,non-practicing
+suit (any plaintiff),around first sale,post_c,-0.5455711517123859,0.20192644792284836,-0.9413902428386545,-0.14975206058611729,66865.0,non-practicing
+"{('constrained', 0.0): 1.125, ('constrained', 1.0): 1.379, ('other', 0.0): 0.734, ('other', 1.0): 1.588}",,means,,,,,,non-practicing

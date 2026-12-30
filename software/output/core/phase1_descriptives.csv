@@ -1,0 +1,54 @@
+measure,value
+patents,384471.0
+share ever sold or merged by 2025 (%),21.38652850279995
+transfers,118093.0
+"patents per transfer, median lot",123.0
+transfers by lot: lot 2-99 (%),33.61333863988551
+transfers by lot: lot 1000+ (%),27.478343339571353
+transfers by lot: lot 100-999 (%),23.119913966111454
+transfers by lot: merger (%),11.124283403758055
+transfers by lot: single (%),4.664120650673621
+transfers by buyer_type: operating (%),82.18183973647888
+transfers by buyer_type: npe (%),15.652070825535807
+transfers by buyer_type: defensive (%),1.9332221215482712
+transfers by buyer_type: public (%),0.23286731643704536
+transfers by seller_type: operating (%),90.02602820160025
+transfers by seller_type: npe (%),9.039760926148265
+transfers by seller_type: defensive (%),0.644132261824428
+transfers by seller_type: public (%),0.2900786104270553
+first transfer at age 0 (% of first transfers),5.872909698996655
+first transfer at age 1 (% of first transfers),11.451505016722408
+first transfer at age 2 (% of first transfers),11.4575858923685
+first transfer at age 3 (% of first transfers),11.754332623897842
+first transfer at age 4 (% of first transfers),10.972332015810277
+first transfer at age 5 (% of first transfers),8.569169960474309
+first transfer at age 6 (% of first transfers),8.012161751292187
+first transfer at age 7 (% of first transfers),7.657038613560354
+first transfer at age 8 (% of first transfers),6.840985101854667
+first transfer at age 9 (% of first transfers),5.156582547886895
+first transfer at age 10 (% of first transfers),3.801763453937367
+first transfer at age 11 (% of first transfers),2.9504408634843418
+first transfer at age 12 (% of first transfers),2.0735785953177257
+first transfer at age 13 (% of first transfers),1.2782000608087565
+first transfer at age 14 (% of first transfers),0.842809364548495
+first transfer at age 15 (% of first transfers),1.3086044390392217
+patent-years held by operating (%),94.7756278499858
+patent-years held by individual (%),2.3897026729751905
+patent-years held by npe (%),1.9102939939401349
+patent-years held by public (%),0.7010984894777691
+patent-years held by defensive (%),0.2232769936211108
+top npe buyer: malikie,3041.0
+top npe buyer: intellectual ventures,1751.0
+top npe buyer: excalibur,1431.0
+top npe buyer: wsou,843.0
+top npe buyer: valtrus,807.0
+top npe buyer: provenance,772.0
+top npe buyer: tahoe,689.0
+top npe buyer: iii,613.0
+top npe buyer: callahan,424.0
+top npe buyer: ot,409.0
+top npe buyer: interdigital,367.0
+top npe buyer: daedalus blue,348.0
+top npe buyer: daedalus,333.0
+top npe buyer: zhigu,322.0
+top npe buyer: gula,314.0

@@ -1,0 +1,15 @@
+,value
+patent_years,2267774.0
+patents,373909.0
+sale_rate_pp,2.571332063953463
+sale_rate_patent_only,1.6916147729006505
+sale_rate_purchase,0.9788894307810214
+sale_rate_non_practicing,0.7127253421196292
+sale_rate_acquisition,0.8478799033766151
+sale_rate_defensive,0.03183738767619701
+mean_raw_v,2.137029086672658
+mean_raw_l,3.6821931991459467
+mean_raw_v_ex,0.642109839869405
+mean_raw_l_ex,0.8477886244396488
+corr_logV_logL,0.6064184951431086
+share_suit_next3,0.0030726165834867145

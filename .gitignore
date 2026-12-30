@@ -1,0 +1,9 @@
+data/
+*.zip
+*.tsv
+*.parquet
+*.duckdb
+.venv/
+__pycache__/
+.env
+.env.*

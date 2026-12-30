@@ -1,0 +1,51 @@
+measure,value
+patents,1030367.0
+share ever sold or merged by 2025 (%),20.1614570342412
+transfers,291867.0
+"patents per transfer, median lot",102.0
+transfers by lot: lot 2-99 (%),35.92595257428897
+transfers by lot: lot 100-999 (%),23.919113842949013
+transfers by lot: lot 1000+ (%),23.73615379607835
+transfers by lot: merger (%),10.577420537436572
+transfers by lot: single (%),5.8413592492470885
+transfers by buyer_type: operating (%),84.93834520517906
+transfers by buyer_type: npe (%),14.635775884221239
+transfers by buyer_type: public (%),0.42587891059969096
+transfers by seller_type: operating (%),89.76209340671106
+transfers by seller_type: npe (%),9.576935980070951
+transfers by seller_type: public (%),0.6609706132179847
+first transfer at age 0 (% of first transfers),6.128903373014918
+first transfer at age 1 (% of first transfers),11.737437240356797
+first transfer at age 2 (% of first transfers),11.56558533145275
+first transfer at age 3 (% of first transfers),11.290237174889404
+first transfer at age 4 (% of first transfers),10.372730904942307
+first transfer at age 5 (% of first transfers),8.657581461174466
+first transfer at age 6 (% of first transfers),8.098220345918156
+first transfer at age 7 (% of first transfers),7.3896320828740185
+first transfer at age 8 (% of first transfers),6.468756167654294
+first transfer at age 9 (% of first transfers),5.096347785902367
+first transfer at age 10 (% of first transfers),4.024800589206545
+first transfer at age 11 (% of first transfers),3.213678834295287
+first transfer at age 12 (% of first transfers),2.206154897779404
+first transfer at age 13 (% of first transfers),1.3647063354144904
+first transfer at age 14 (% of first transfers),0.9078787120253012
+first transfer at age 15 (% of first transfers),1.477348763099496
+patent-years held by operating (%),92.24605203453525
+patent-years held by individual (%),3.1708760858899865
+patent-years held by npe (%),2.979585712466565
+patent-years held by public (%),1.6034861671081904
+top npe buyer: malikie,6645.0
+top npe buyer: rpx,4117.0
+top npe buyer: intellectual ventures,3509.0
+top npe buyer: provenance,2027.0
+top npe buyer: wsou,2024.0
+top npe buyer: excalibur,1613.0
+top npe buyer: interdigital,1530.0
+top npe buyer: tahoe,1428.0
+top npe buyer: ot,1214.0
+top npe buyer: valtrus,1180.0
+top npe buyer: iii,1132.0
+top npe buyer: callahan,838.0
+top npe buyer: rockstar,707.0
+top npe buyer: round,590.0
+top npe buyer: monterey,583.0

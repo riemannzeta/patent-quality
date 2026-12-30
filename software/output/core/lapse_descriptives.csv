@@ -1,0 +1,16 @@
+,value
+decisions,384192.0
+lapse_pct,13.321724554389473
+holders,27817.0
+sd_log_first_words,0.4684665317474783
+sd_log_min_words,0.525988665205788
+sd_n_indep,1.826302755259779
+sd_narrowing,0.9055867026804406
+sd_leniency,0.15089434613071323
+sd_alice_p,0.1524970212563599
+n_log_first_words,384192.0
+n_log_min_words,384192.0
+n_n_indep,384192.0
+n_narrowing,330822.0
+n_leniency,227648.0
+n_alice_p,224924.0

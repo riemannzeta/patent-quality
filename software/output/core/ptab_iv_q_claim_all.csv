@@ -1,0 +1,15 @@
+spec,term,coef,se,F,n,lo,hi,boot_ok,fwd_rate_high,fwd_rate_low
+third-party credited,first stage: petition (pp) per unit Z,93.77495215043061,2.92045151698552,1031.0356943926167,5365,,,,,
+third-party credited,balance: q_z per unit Z,-0.0260385366860243,0.07079928617543292,,5365,,,,,
+third-party credited,probit FWD on Z,1.7471003923572563,,,5365,,,,,
+third-party credited,"survived | FWD, naive (pp per SD q)",0.2396807710775275,2.1668519982397414,,511,-4.0072711053010135,4.486632647456069,,,
+third-party credited,"survived | FWD, Heckit (pp per SD q)",0.38062172095448044,,,511,-3.7932175234228227,4.819617043956287,500.0,,
+third-party credited,IMR coefficient,-7.906574520684462,,,511,,,,,
+third-party credited,Lee bounds: high- minus low-Q survival (pp),,,,511,3.212851405622491,8.433734939759038,,0.09287579261469601,0.09761549925484352
+own petitions only,first stage: petition (pp) per unit Z,91.86465547920328,2.997092089105507,939.4998748312333,5365,,,,,
+own petitions only,balance: q_z per unit Z,0.006464880337241779,0.07044088821240098,,5365,,,,,
+own petitions only,probit FWD on Z,1.615690762607756,,,5365,,,,,
+own petitions only,"survived | FWD, naive (pp per SD q)",0.2396807710775275,2.1668519982397414,,511,-4.0072711053010135,4.486632647456069,,,
+own petitions only,"survived | FWD, Heckit (pp per SD q)",0.3631592088701238,,,511,-3.6827102577234294,4.716349195413185,500.0,,
+own petitions only,IMR coefficient,-7.207703627502694,,,511,,,,,
+own petitions only,Lee bounds: high- minus low-Q survival (pp),,,,511,3.212851405622491,8.433734939759038,,0.09287579261469601,0.09761549925484352

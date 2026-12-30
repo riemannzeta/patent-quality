@@ -1,0 +1,9 @@
+term,coef,lo,hi,n,boot_ok,fwd_rate_high,fwd_rate_low,sample
+"survived | FWD, naive (pp per SD crowding D)",-1.6831786254924546,-6.958090601680848,3.591733350695939,189,,,,core
+"survived | FWD, Heckit (pp per SD crowding D)",-1.8151459838023243,-7.727734160434493,3.105569855435886,189,500.0,,,core
+petitioned within 15 months (pp per SD crowding D),-0.6818484212953544,-2.6603638979305178,1.2966670553398087,1824,,,,core
+"survived | FWD, naive (pp per SD Q_claim)",-2.978966957900157,-9.699452913890925,3.7415189980906103,189,,,,core
+"survived | FWD, Heckit (pp per SD Q_claim)",-2.7536997864417034,-9.757773491041375,4.9128432227369165,189,500.0,,,core
+petitioned within 15 months (pp per SD Q_claim),3.258093083638646,1.2598442467875914,5.2563419204897,1824,,,,core
+Lee bounds: high- minus low-D survival (pp),,1.0869565217391326,6.521739130434785,189,,0.10087719298245613,0.10635964912280702,core
+base survival given FWD (%),25.925925925925924,,,189,,,,core
